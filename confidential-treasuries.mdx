@@ -53,17 +53,13 @@ Trezu supports two ways to do that, depending on how your team wants to operate.
 
 <div style={{height: "10px"}} />
 
-**Automatic bridging through temporary deposit addresses**
+**Automatic bridging through deposit addresses**
 
-Your treasury can receive public funds on a temporary account and automatically bridge them to the private. This allows you to fund your treasury from any external wallet just as you would with a public treasury.
+Your treasury can receive public funds on a deposit address and automatically bridge them to the private shard. This allows you to fund your treasury from any external wallet just as you would with a public treasury.
 
-Furthermore, using a unique deposit address for each transfer makes it harder for external observers to link multiple deposits, wallets, or counterparties to the same treasury, which provides additional privacy.
+The deposit address does not change, so you can reuse it for every deposit.
 
-![deposit through temporary address](/assets/docs/confidential/single-use-address.webp)
-
-<Warning>
-  Temporary deposit addresses are single-use and remain valid for 72 hours. If the address expires, create a new one before sending funds.
-</Warning>
+![deposit address](/assets/docs/confidential/deposit-address.webp)
 
 
 <div style={{height: "10px"}} />
@@ -116,7 +112,7 @@ This is how confidential treasuries work: they are deployed on their own private
 
 <Accordion title="How do I fund a confidential treasury?">
 
-To deposit funds into a confidential treasury, you can either use [**near.com**](https://near.com/) and [fund the treasury's account](/guides/funding-confidential-treasuries) through a confidential account there, or let Trezu handle the bridging process for you automatically through a temporary deposit address.
+To deposit funds into a confidential treasury, you can either use [**near.com**](https://near.com/) and [fund the treasury's account](/guides/funding-confidential-treasuries) through a confidential account there, or let Trezu handle the bridging process for you automatically through a deposit address.
 
 </Accordion>
 
