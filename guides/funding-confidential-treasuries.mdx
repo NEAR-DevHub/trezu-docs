@@ -8,24 +8,22 @@ description: "Learn how to fund a confidential treasury using near.com"
 For teams that want to manage the bridging process themselves, this guide explains how to fund a confidential treasury through [near.com](https://near.com/).
 
 <Tip>
-If you do not want to interact with [near.com](https://near.com/) or manage private accounts, you can use the automatic bridging flow in NEAR Business.
+If you do not want to interact with [near.com](https://near.com/) or manage private accounts, you can use the automatic bridging flow in Trezu.
 
-Simply use the `Receive` button in your confidential treasury's dashboard to generate a temporary deposit address, then send the funds from any external wallet to that address.
+Simply use the `Deposit` button in your confidential treasury's dashboard to get your treasury's deposit address, then send the funds from any external wallet to that address.
 
-Remember that temporary deposit addresses are single-use and remain valid for 72 hours, so make sure to create a new one if the address expires before you send the funds.
+The deposit address does not change, so you can reuse it for every deposit.
 </Tip>
 
 ---
 
 ## Get Your Address
 
-Click in `Receive` in your confidential treasury's [dashboard](https://business.near.com/), and then select "From confidential user".
+Click in `Deposit` in your confidential treasury's [dashboard](https://trezu.app/), and then select `near.com` as the network.
 
-![Near Business Receive](/assets/docs/confidential/nb-receive.webp)
+You will see the `near.com` address of your confidential treasury. Copy this address, as you will need it to send funds from your `near.com` account.
 
-You will see a deposit address for your confidential treasury. Copy this address, as you will need it to send funds from your `near.com` account.
-
-![Near Business Address](/assets/docs/confidential/nb-private-address.webp)
+![Trezu near.com address](/assets/docs/confidential/trezu-near-com-address.webp)
 
 ---
 
@@ -49,7 +47,7 @@ Once that deposit is complete, go back to the home screen and send the funds to 
 
 ![Sending funds to another near.com account](/assets/docs/confidential/near-com-another-near-account.webp)
 
-Select the token you want to send and enter the treasury's account ID as the destination. Once it completes, you will see the funds in your confidential treasury's [dashboard](https://business.near.com), ready to use for payments and swaps.
+Select the token you want to send and enter the treasury's `near.com` address you copied earlier as the destination, including the `nearcom:` prefix. Once it completes, you will see the funds in your confidential treasury's [dashboard](https://trezu.app/), ready to use for payments and swaps.
 
 <Danger>
    As [confidential treasuries](/confidential-treasuries) are deployed on `near.com`'s private shards, they are effectively `near.com` accounts.
